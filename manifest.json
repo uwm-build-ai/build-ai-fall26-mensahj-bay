@@ -78,5 +78,40 @@
     "note": "1"
    }
   ]
+ },
+ "my_brief": {
+  "sha": "2cb7e52463f385aa2cbdd158ec531df29dc109a1",
+  "entry": "module_08/app.md",
+  "files": [
+   "module_08/app.md",
+   "module_08/welcome.md",
+   "module_08/zim.yaml",
+   "module_08/pitch.yaml",
+   "module_08/map.md",
+   "module_08/features.yaml",
+   "module_01/cv.md"
+  ],
+  "by": "mensahj",
+  "engine": "47e2200",
+  "at": "2026-12-01T21:48:17.836Z",
+  "history": [
+   {
+    "sha": "2cb7e52463f385aa2cbdd158ec531df29dc109a1",
+    "at": "2026-12-01T21:48:17.836Z",
+    "entry": "module_08/app.md",
+    "engine": "47e2200",
+    "parts": [
+     "import",
+     "persona",
+     "pitch",
+     "runner",
+     "dataset",
+     "datagrid",
+     "tabs"
+    ],
+    "todo": 0,
+    "note": "app.md"
+   }
+  ]
  }
 }
