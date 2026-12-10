@@ -80,7 +80,7 @@
   ]
  },
  "my_brief": {
-  "sha": "2cb7e52463f385aa2cbdd158ec531df29dc109a1",
+  "sha": "f0f642d2f75d040801dbc862df3bf19652b8ee9a",
   "entry": "module_08/app.md",
   "files": [
    "module_08/app.md",
@@ -92,9 +92,26 @@
    "module_01/cv.md"
   ],
   "by": "mensahj",
-  "engine": "47e2200",
-  "at": "2026-12-01T21:48:17.836Z",
+  "engine": "e254bd7",
+  "at": "2026-12-10T07:14:19.953Z",
   "history": [
+   {
+    "sha": "f0f642d2f75d040801dbc862df3bf19652b8ee9a",
+    "at": "2026-12-10T07:14:19.953Z",
+    "entry": "module_08/app.md",
+    "engine": "e254bd7",
+    "parts": [
+     "import",
+     "persona",
+     "pitch",
+     "runner",
+     "dataset",
+     "datagrid",
+     "tabs"
+    ],
+    "todo": 0,
+    "note": "Final"
+   },
    {
     "sha": "2cb7e52463f385aa2cbdd158ec531df29dc109a1",
     "at": "2026-12-01T21:48:17.836Z",
