@@ -1,0 +1,25 @@
+- so_that: Maya asks for help as soon as she gets stuck so that she can spend more of her evening practicing.
+  as_a: Second-year UWM student taking introductory statistics
+  headline: Post Exercise
+  i_want: I want to post the statistics exercise and show where I got stuck.
+  value_why: Enables quick help request, but large uploads risk server load.
+  business_value: 65
+  tech_note: 'comment: Ensure exercise upload supports images and text formatting.; advice: Validate user input to prevent malicious content.; risk: Large file uploads may strain server storage.'
+  effort: 3
+  feature: feature_01
+- so_that: Maya finds a peer who can explain her exact topic so that she can get help that night.
+  as_a: Second-year UWM student taking introductory statistics
+  headline: AI Match Peer
+  i_want: 🤖 I want AI to use my course, topic, and available times to match me with a peer who passed the same class.
+  value_why: Matches qualified peers quickly, yet AI errors could mispair users.
+  business_value: 78
+  tech_note: 'comment: Integrate course catalog API for accurate class identification.; advice: Allow users to adjust matching criteria manually.; risk: AI matching errors could pair with unqualified peers.'
+  effort: 0
+- so_that: Maya gets a confirmed time so that she can finish a 20-minute walkthrough and try the next problem on her own.
+  as_a: Second-year UWM student taking introductory statistics
+  headline: Confirm Walkthrough
+  i_want: 👤 I want my matched peer to accept my request and confirm a time for the walkthrough.
+  value_why: Secures schedule, but last‑minute cancellations may disrupt sessions.
+  business_value: 75
+  tech_note: 'comment: Implement notification system for acceptance and reminders.; advice: Set timeout for unresponded requests to free slots.; risk: Peer may cancel last minute, disrupting schedule.'
+  effort: 0
